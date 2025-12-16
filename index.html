@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cyber Terminal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="matrix"></canvas>
+
+  <div class="container">
+    <h1 class="glitch">ZAKI HACKER</h1>
+
+    <!-- Fake Login -->
+    <div class="panel">
+      <p>LOGIN REQUIRED</p>
+      <input placeholder="Username">
+      <input type="password" placeholder="Password">
+      <button onclick="login()">ENTER</button>
+    </div>
+
+    <!-- Terminal -->
+    <div class="panel terminal">
+      <p id="terminalText"></p><span class="cursor"></span>
+    </div>
+
+    <!-- Dashboard -->
+    <div class="panel">
+      <p id="scanStatus">Scanning network...</p>
+    </div>
+
+    <!-- Hacker Typer -->
+    <div class="panel">
+      <p>HACKER TYPER (PRESS ANY KEY)</p>
+      <pre id="hackerTyper"></pre>
+    </div>
+  </div>
+
+  <!-- YOUR MAIN SCRIPT -->
+  <script src="script.js"></script>
+
+  <!-- NOUPE CHATBOT EMBED (ADDED HERE) -->
+  <script src="https://www.noupe.com/embed/019b26346f4d72e999ddcac4272e74a373c3.js"></script>
+
+</body>
+</html>
